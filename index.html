@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103c30">
+  <title>GramSeva AI | Laugram, Bankura</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a href="#home" class="brand" aria-label="GramSeva AI home">
+      <svg class="brand-mark" viewBox="0 0 46 46" role="img" aria-label="Village landscape">
+        <circle cx="34" cy="11" r="7" fill="#e6ac58"/>
+        <path d="M3 25 15 15l12 10v17H3z" fill="#b96f48"/>
+        <path d="m0 26 15-13 15 13-3 3-12-10L3 29z" fill="#704737"/>
+        <path d="M2 32c8-5 15-5 22 0s14 5 21 0v12H2z" fill="#16845e"/>
+        <path d="M2 37c8-4 15-4 22 0s14 4 21 0" fill="none" stroke="#d7edbd" stroke-width="2"/>
+      </svg>
+      <span class="brand-name">GramSeva <b>AI</b><small>Laugram, Bankura</small></span>
+    </a>
+    <button class="mobile-menu" id="mobile-menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"></nav>
+    <div class="header-actions">
+      <button class="language-switch" id="language-toggle" aria-label="Switch language">বাংলা</button>
+      <button class="icon-button notification-button" id="notification-button" aria-label="Notifications">♧<span id="unread-count" class="count-badge">2</span></button>
+      <button class="profile-button" id="profile-button" aria-label="Profile and demo information">KH</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer"><span>GramSeva AI · Local demonstration for Laugram, Bankura</span><button class="text-button" data-action="about">About this demo</button></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <div id="assistant-root"></div>
+</body>
+</html>
